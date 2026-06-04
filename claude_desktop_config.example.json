@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "first-time-coding": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "cwd": "/FULL/PATH/TO/First-time"
+    }
+  }
+}
