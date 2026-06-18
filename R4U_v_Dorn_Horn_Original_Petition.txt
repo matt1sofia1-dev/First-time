@@ -48,10 +48,12 @@ the Lease as provided by Paragraph 33.C of the Lease.
 amount in controversy exceeds $500.00 and is within the jurisdictional limits of
 the county court at law.
 
-     7.   Venue is proper in Hunt County, Texas, under Sections 15.001 and
-15.0115 of the Texas Civil Practice and Remedies Code because the Property that
-is the subject of this suit is located in Hunt County, Texas, and because all or a
-substantial part of the events giving rise to the claims occurred in Hunt County.
+     7.   Venue is mandatory in Hunt County, Texas, under Section 15.0115(a) of
+the Texas Civil Practice and Remedies Code because the Property that is the
+subject of this suit is located in Hunt County, Texas, and this is a suit between
+a landlord and tenant arising under a lease.  Venue is also proper under Section
+15.001 because all or a substantial part of the events giving rise to the claims
+occurred in Hunt County.
 
 
                     IV. CONDITIONS PRECEDENT
@@ -75,7 +77,10 @@ extended for the period August 1, 2025, through July 31, 2026.
 the Lease and is the current owner and landlord of the Property.
 
      11.  The Lease is a valid, binding, and enforceable contract between the
-parties.
+parties.  A true and correct copy of the Lease is attached hereto as Exhibit A
+and incorporated herein by reference pursuant to Rule 59 of the Texas Rules of
+Civil Procedure.  True and correct copies of the Lease Renewal and Lease
+Extension are attached hereto as Exhibits B and C, respectively.
 
                    B. The Unauthorized Animal Violation
 
@@ -108,8 +113,9 @@ by Landlord.
 
      15.  Defendants maintained the unauthorized animal at the Property
 continuously from September 5, 2025, through at least the date of the Final
-Judgment entered in the eviction proceedings on June 18, 2026, a period of no
-fewer than 287 days.
+Judgment entered in the eviction proceedings on June 18, 2026 (the date on which
+Defendants' right to occupy the Premises was terminated), a period of no fewer
+than 287 days.
 
      16.  Under Paragraph 9.B(2) of the Lease, Defendants are liable for an
 initial charge of $500.00 plus $100.00 per day for each day thereafter that the
@@ -121,9 +127,13 @@ less than $29,100.00, calculated as follows:
                                                 -----------
           Total (through June 18, 2026):        $ 29,100.00
 
-     17.  The daily charges of $100.00 per day continued to accrue after June 18,
-2026, and Plaintiff seeks recovery of all such charges through the date of trial
-or the date the violation ceased, whichever is later.
+     17.  Each daily charge of $100.00 vested and became due as additional rent
+on the day it accrued.  Plaintiff seeks recovery of all such charges that vested
+during the term of the Lease through termination of Defendants' right to occupy
+the Premises on June 18, 2026.  To the extent Defendants remained in possession
+of the Property with the unauthorized animal after that date, Plaintiff also
+seeks recovery of any additional charges accruing through the date of actual
+vacatur.
 
                    C. The Unauthorized Alterations
 
@@ -312,26 +322,57 @@ costs, expenses, and losses arising from Defendants' unauthorized pet and
 unauthorized alterations.
 
 
-            COUNT V: UNJUST ENRICHMENT (ALTERNATIVE THEORY)
+                    COUNT V: WASTE
 
      49.  Plaintiff incorporates by reference all preceding paragraphs.
 
-     50.  In the alternative, and to the extent the Lease or any provision
+     50.  A tenant has a duty to care for leased premises in a reasonable manner,
+whether by express covenant or by implication.  See Great Atl. & Pac. Tea Co. v.
+Athens Lodge No. 165, 207 S.W.2d 217, 223 (Tex. Civ. App.--Fort Worth 1947,
+writ ref'd n.r.e.).
+
+     51.  Defendants committed waste upon the Property by, among other things:
+
+          (a) causing or permitting unauthorized painting of the interior of the
+     Property without Landlord's consent, thereby altering and damaging the
+     premises; and
+
+          (b) keeping an unauthorized animal at the Property, resulting in damage
+     to the carpets, flooring, and other surfaces of the Property beyond normal
+     wear and tear.
+
+     52.  Such conduct constitutes waste under Texas common law.  Plaintiff is
+entitled to recover damages for waste in a separate action following an eviction
+judgment.  See Tex. Prop. Code Section 24.008.
+
+     53.  As a direct and proximate result of Defendants' waste, Plaintiff has
+sustained damages in an amount to be proven at trial, measured by the reasonable
+cost of necessary repairs to restore the Property to its condition prior to the
+injury.  See Flores v. Rizik, 683 S.W.2d 112, 115 (Tex. App.--San Antonio 1984,
+no writ); Nielson v. Okies, 503 S.W.2d 614, 616 (Tex. Civ. App.--El Paso 1973,
+no writ).
+
+
+            COUNT VI: UNJUST ENRICHMENT (ALTERNATIVE THEORY)
+
+     54.  Plaintiff incorporates by reference all preceding paragraphs.
+
+     55.  In the alternative, and to the extent the Lease or any provision
 thereof is found to be unenforceable as to any claim, Defendants were unjustly
 enriched by maintaining an unauthorized animal at the Property while refusing to
 pay the contractual animal charges due under the Lease.
 
-     51.  Defendants received a benefit -- the use of the Property for
+     56.  Defendants received a benefit -- the use of the Property for
 themselves and their unauthorized pet -- for which they did not pay the agreed
 compensation.  It would be unjust for Defendants to retain that benefit without
 compensating Plaintiff.
 
 
-            COUNT VI: DECLARATORY JUDGMENT
+            COUNT VII: DECLARATORY JUDGMENT
 
-     52.  Plaintiff incorporates by reference all preceding paragraphs.
+     57.  Plaintiff incorporates by reference all preceding paragraphs.
 
-     53.  Under Chapter 37 of the Texas Civil Practice and Remedies Code
+     58.  Under Chapter 37 of the Texas Civil Practice and Remedies Code
 (Uniform Declaratory Judgments Act), Plaintiff requests the Court to declare that:
 
           (a) Paragraph 9.B(2) of the Lease is a valid and enforceable provision
@@ -340,7 +381,14 @@ compensating Plaintiff.
      animal restrictions;
 
           (b) the animal charges constitute additional rent under the Lease and
-     are recoverable as liquidated damages;
+     are recoverable as enforceable liquidated damages, not an unenforceable
+     penalty, because: (i) the harm from an unauthorized animal was uncertain or
+     difficult to estimate at the time of contracting; and (ii) the stipulated
+     amount is a reasonable forecast of just compensation for the harm caused.
+     See Walter E. Heller & Co. v. Allen, 412 S.W.2d 712, 719 (Tex. Civ. App.--
+     Corpus Christi 1967, writ ref'd n.r.e.) (stipulated damages provisions are
+     generally enforceable unless the defendant pleads and proves that the
+     provision is in fact a penalty);
 
           (c) Paragraph 27.B(4) of the Lease entitles Plaintiff to 18% annual
      interest, compounded annually, on all unpaid amounts from the date each
@@ -349,13 +397,19 @@ compensating Plaintiff.
           (d) Defendants are jointly and severally liable for all amounts due
      under the Lease.
 
-     54.  An actual and justiciable controversy exists between the parties
+     59.  An actual and justiciable controversy exists between the parties
 regarding the enforceability of the daily animal charges and the total amount due.
 
 
-                     VII. COLLATERAL ESTOPPEL
+                     VIII. COLLATERAL ESTOPPEL
 
-     55.  The Eviction Judgment entered on June 18, 2026, in Cause No. CC2600291,
+     60.  Pursuant to Section 24.008 of the Texas Property Code, a judgment
+awarding possession in an eviction action is not a bar to a subsequent action
+for other remedies, including trespass, damages, waste, rent, or mesne profits.
+Accordingly, this action for damages, contractual fines, attorney's fees, and
+other relief is expressly authorized notwithstanding the prior Eviction Judgment.
+
+     61.  The Eviction Judgment entered on June 18, 2026, in Cause No. CC2600291,
 is a final judgment on the merits.  The following issues were actually litigated
 and necessarily determined in that proceeding:
 
@@ -372,22 +426,23 @@ and necessarily determined in that proceeding:
           (d) the foregoing conduct constitutes material non-compliance with the
      Lease under Paragraph 27.B.
 
-     56.  Defendants had a full and fair opportunity to litigate these issues in
+     62.  Defendants had a full and fair opportunity to litigate these issues in
 the eviction proceedings, appeared in person, and announced ready for trial.
 
-     57.  Plaintiff is entitled to the offensive use of collateral estoppel to
+     63.  Plaintiff is entitled to the offensive use of collateral estoppel to
 preclude Defendants from re-litigating these issues.  See Sysco Food Servs.,
 Inc. v. Trapnell, 890 S.W.2d 796 (Tex. 1994).
 
 
-                     VIII. DAMAGES
+                        IX. DAMAGES
 
-     58.  As a result of Defendants' breaches of the Lease, Plaintiff has
-sustained damages in the following categories:
+     64.  As a result of Defendants' breaches of the Lease and waste upon the
+Property, Plaintiff has sustained damages in the following categories:
 
           (a) Unauthorized animal charges under Lease Paragraph 9.B(2):
               No less than $29,100.00 as of June 18, 2026, plus $100.00 per
-              day for each additional day the violation continues;
+              day for each additional day the violation continued through the
+              date of actual vacatur;
 
           (b) Attorney's fees incurred in the eviction proceedings:
               $6,540.00;
@@ -395,9 +450,13 @@ sustained damages in the following categories:
           (c) Court costs, filing fees, and service costs from the eviction
               proceedings: exact amount to be proven at trial;
 
-          (d) Property damage and restoration costs (repainting, carpet
-              cleaning, pet treatment, deodorizing, extermination, and
-              related repairs): exact amount to be proven at trial;
+          (d) Property damage, waste, and restoration costs (repainting,
+              carpet cleaning, pet treatment, deodorizing, extermination, and
+              related repairs): exact amount to be proven at trial, measured
+              by the reasonable cost of necessary repairs to restore the
+              Property to its condition prior to the injury.  See Flores v.
+              Rizik, 683 S.W.2d 112, 115 (Tex. App.--San Antonio 1984, no
+              writ);
 
           (e) Contractual interest at 18% per year, compounded annually,
               on all unpaid amounts from the date each became due (Lease
@@ -407,13 +466,13 @@ sustained damages in the following categories:
               law.
 
 
-                        IX. ATTORNEY'S FEES
+                        X. ATTORNEY'S FEES
 
-     59.  Plaintiff has been required to retain the services of Kelley | Clarke,
+     65.  Plaintiff has been required to retain the services of Kelley | Clarke,
 P.C. to prosecute this action and has incurred or will incur reasonable and
 necessary attorney's fees in connection with this suit.
 
-     60.  Plaintiff is entitled to recover its reasonable and necessary
+     66.  Plaintiff is entitled to recover its reasonable and necessary
 attorney's fees in this action under:
 
           (a) Lease Paragraphs 27.B(5)(d)-(e) and 29;
@@ -424,11 +483,15 @@ attorney's fees in this action under:
           (c) Chapter 37 of the Texas Civil Practice and Remedies Code
      (declaratory judgment).
 
-     61.  Plaintiff presented its claim to Defendants and Defendants failed to
-tender payment within 30 days, as required by Section 38.002 of the Texas Civil
-Practice and Remedies Code.
+     67.  On or about _____________, 2026, Plaintiff presented its claim to
+Defendants in writing, demanding payment of all amounts due under the Lease,
+including the accrued animal charges, attorney's fees from the eviction
+proceedings, and property damage costs.  Defendants failed to tender payment
+within 30 days after such presentment, as required by Section 38.002 of the
+Texas Civil Practice and Remedies Code.  See Tierney v. Lane, Gorman, Trubitt
+& Co., 664 S.W.2d 840, 843 (Tex. App.--Corpus Christi 1984, no writ).
 
-     62.  In the event of an appeal, Plaintiff requests an award of conditional
+     68.  In the event of an appeal, Plaintiff requests an award of conditional
 appellate attorney's fees in the following amounts, contingent on the outcome of
 the appeal:
 
@@ -439,19 +502,19 @@ the appeal:
               Supreme Court:                             $____________.
 
 
-                      X. INTEREST
+                      XI. INTEREST
 
-     63.  Plaintiff is entitled to prejudgment interest on all damages awarded
+     69.  Plaintiff is entitled to prejudgment interest on all damages awarded
 herein at the contractual rate of 18% per year, compounded annually, as provided
 by Paragraph 27.B(4) of the Lease, or alternatively at the rate provided by
 Sections 304.003 and 304.104 of the Texas Finance Code.
 
-     64.  Plaintiff is entitled to post-judgment interest at the applicable rate
+     70.  Plaintiff is entitled to post-judgment interest at the applicable rate
 under Section 304.003 of the Texas Finance Code from the date of judgment until
 paid.
 
 
-                     XI. PRAYER FOR RELIEF
+                     XII. PRAYER FOR RELIEF
 
      WHEREFORE, Plaintiff R4U Ventures, LLC respectfully requests that, upon
 final hearing, this Court enter judgment against Defendants Brian Dorn and
@@ -459,14 +522,15 @@ Travis Horn, jointly and severally, for the following relief:
 
      1.   Actual damages in an amount no less than $29,100.00 for accrued
 unauthorized animal charges under Lease Paragraph 9.B(2), plus $100.00 per day
-for each additional day the violation continued after June 18, 2026;
+for each additional day the violation continued through the date of actual
+vacatur;
 
      2.   Damages in the amount of $6,540.00 for attorney's fees incurred in
 the eviction proceedings;
 
-     3.   Damages for property restoration costs, including but not limited to
-repainting, carpet cleaning, pet treatment, deodorizing, and extermination, in
-an amount to be proven at trial;
+     3.   Damages for waste and property restoration costs, including but not
+limited to repainting, carpet cleaning, pet treatment, deodorizing, and
+extermination, in an amount to be proven at trial;
 
      4.   Reasonable and necessary attorney's fees incurred in this action,
 including conditional appellate attorney's fees;
@@ -478,8 +542,9 @@ per year, compounded annually, from the date each amount became due;
 
      7.   A declaration under Chapter 37, Texas Civil Practice and Remedies
 Code, that Paragraph 9.B(2) of the Lease is valid and enforceable, that the
-animal charges constitute additional rent recoverable as liquidated damages, and
-that Defendants are jointly and severally liable;
+animal charges constitute additional rent recoverable as enforceable liquidated
+damages and not an unenforceable penalty, and that Defendants are jointly and
+severally liable;
 
      8.   All court costs and costs of service; and
 
